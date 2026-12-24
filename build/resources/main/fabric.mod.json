@@ -1,0 +1,31 @@
+
+{
+    "schemaVersion": 1,
+    "id": "aurex-client",
+    "version": "1.0.0",
+    "name": "AUREX CLIENT",
+    "description": "AUREX Client - Custom HUD, Visuals and PvP features.",
+    "authors": [
+        "SekretnyPL"
+    ],
+    "license": "CC0-1.0",
+    "icon": "assets/aurex-client/icon.png",
+    "environment": "client",
+    "entrypoints": {
+        "main": [
+            "net.aurex.mod.AUREXCLIENT"
+        ],
+        "client": [
+            "net.aurex.mod.AUREXClientEntrypoint"
+        ]
+    },
+    "mixins": [
+        "aurex-client.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.20.1",
+        "minecraft": "~1.21.11",
+        "java": ">=21",
+        "fabric-api": "*"
+    }
+}
